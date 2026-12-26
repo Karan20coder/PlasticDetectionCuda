@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198">
+<rect width="960" height="198" fill="#102e29" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="white" font-size="18">
+<text x="28" y="39" font-size="20" font-weight="bold">Detection confidence · one test image</text>
+<text x="28" y="87">Plastic bag / wrapper</text><text x="28" y="133">Bottle cap</text>
+<path stroke="#365850" stroke-width="20" d="M250 80h600 M250 126h600"/>
+<path stroke="#a6edab" stroke-width="20" d="M250 80h288 M250 126h180"/>
+<text x="873" y="87">0.48</text><text x="873" y="133">0.30</text>
+<text x="28" y="175" fill="#ffce85">Bottle body missed</text><text x="250" y="175">0</text><text x="537" y="175">0.5</text><text x="838" y="175">1</text>
+</g></svg>
